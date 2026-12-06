@@ -1,0 +1,4 @@
+# Example daily schedules
+0 8 * * * python scripts/daily_sprint.py
+0 9 * * * python scripts/social_drafts.py
+*/15 9-17 * * MON-FRI python scripts/health_check.py
